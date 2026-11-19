@@ -72,7 +72,7 @@
     <em>Stud Academy is the events and education branch of the Delft-based student staffing agency Stud. It organizes accessible lunch lectures, workshops, and inspiration sessions for students on topics outside regular textbooks, such as soft skills, tax tips, leadership, and societal themes. Its goal is to broaden students' horizons and offer them a perspective beyond the familiar "Delft bubble."</em>
   </div>
   <div class="entry-right">
-    <em>2024 – 2025</em>
+    <em>2026 – 2027</em>
   </div>
 </div>
 
