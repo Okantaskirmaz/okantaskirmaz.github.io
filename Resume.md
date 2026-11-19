@@ -68,6 +68,18 @@
 ### Committee work
 <div class="entry">
   <div class="entry-left">
+    <a href="https://stud.nl/stud-returns" target="_blank">Committee member | Academy</a> <br>
+    <em>Stud Academy is the events and education branch of the Delft-based student staffing agency Stud. It organizes accessible lunch lectures, workshops, and inspiration sessions for students on topics outside regular textbooks, such as soft skills, tax tips, leadership, and societal themes. Its goal is to broaden students' horizons and offer them a perspective beyond the familiar "Delft bubble."</em>
+  </div>
+  <div class="entry-right">
+    <em>2024 – 2025</em>
+  </div>
+</div>
+
+<br>
+
+<div class="entry">
+  <div class="entry-left">
     <a href="https://www.students4sustainability.nl/nl/evenementen/festable-61" target="_blank">Committee member | Festable</a> <br>
     <em>Festable is a unique event designed to raise student awareness about sustainability in a fun and trendy way. Together with five other enthusiastic students, we are organizing this event. From a DJ contest at an iconic location to inspiring talks and workshops on circular festivals, we combine entertainment with education, making sustainability accessible and exciting for everyone!</em>
   </div>
